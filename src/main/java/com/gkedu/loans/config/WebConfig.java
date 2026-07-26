@@ -15,8 +15,12 @@ public class WebConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
-                        .allowedOrigins("http://localhost:8080")
-                        .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
+                        .allowedOrigins(
+                                "http://localhost:5173",
+                                "https://gkeducationloans-frontend.vercel.app",
+                                "https://gkeducationloans-frontend-e9k0n3bbv-anusha-kasarla.vercel.app"
+                        )
+                        .allowedMethods("*")
                         .allowedHeaders("*");
             }
         };

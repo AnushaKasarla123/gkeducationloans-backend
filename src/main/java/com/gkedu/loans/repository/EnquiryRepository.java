@@ -1,3 +1,4 @@
+
 package com.gkedu.loans.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
